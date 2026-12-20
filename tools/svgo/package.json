@@ -1,0 +1,10 @@
+{
+  "name": "svgwm-tools-svgo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "svgo": "4.1.0",
+    "@oxvg/napi": "latest"
+  }
+}

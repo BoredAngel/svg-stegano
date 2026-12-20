@@ -1,0 +1,1935 @@
+{
+  "seed": 42,
+  "generated_utc": "2026-12-17T13:27:28.890628+00:00",
+  "libraries": {
+    "bootstrap_icons": {
+      "repo": "https://github.com/twbs/icons",
+      "license": "MIT",
+      "license_file": "datasets/licenses/bootstrap_icons_LICENSE",
+      "commit_sha": "6cfbca3118744b2f112eec7620aaf6fd0ec11465",
+      "total_available": 2078,
+      "sampled": 100,
+      "expected_regime": "decimal"
+    },
+    "heroicons": {
+      "repo": "https://github.com/tailwindlabs/heroicons",
+      "license": "MIT",
+      "license_file": "datasets/licenses/heroicons_LICENSE",
+      "commit_sha": "616b7a4dbbf3d011760af8066262cd5c6b3868f3",
+      "total_available": 648,
+      "sampled": 100,
+      "expected_regime": "decimal"
+    },
+    "material_symbols": {
+      "repo": "https://github.com/google/material-design-icons",
+      "license": "Apache-2.0",
+      "license_file": "datasets/licenses/material_symbols_LICENSE",
+      "commit_sha": "10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7",
+      "total_available": 4157,
+      "sampled": 100,
+      "expected_regime": "integer"
+    },
+    "logos_simple_icons": {
+      "repo": "https://github.com/simple-icons/simple-icons",
+      "license": "CC0-1.0",
+      "license_file": "datasets/licenses/simple_icons_LICENSE.md",
+      "commit_sha": "e435c5fbddb13e490f4746281cda378a3c9e7001",
+      "total_available_pool": 150,
+      "complex_candidates_ge_2kb": 25,
+      "sampled": 15,
+      "expected_regime": "decimal"
+    }
+  },
+  "items": [
+    {
+      "id": "bootstrap/6-circle",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/6-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/arrow-left-square",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/arrow-left-square.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/arrow-right-circle",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/arrow-right-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/arrow-up-right-circle-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/arrow-up-right-circle-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/arrow-up",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/arrow-up.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/arrows-angle-contract",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/arrows-angle-contract.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/badge-tm",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/badge-tm.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/bag-dash",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/bag-dash.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/bag-plus",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/bag-plus.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/bezier",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/bezier.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/boombox-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/boombox-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/border-outer",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/border-outer.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/box-arrow-in-down",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/box-arrow-in-down.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/box-arrow-up-left",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/box-arrow-up-left.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/browser-firefox",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/browser-firefox.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/bucket-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/bucket-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/bus-front",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/bus-front.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/calendar-day",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/calendar-day.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/calendar-minus",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/calendar-minus.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/calendar-plus",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/calendar-plus.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/calendar2-day",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/calendar2-day.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/calendar2-x",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/calendar2-x.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/calendar3-range-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/calendar3-range-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/calendar3-range",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/calendar3-range.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/caret-down-square",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/caret-down-square.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/caret-right-square-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/caret-right-square-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/chat-right-text",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/chat-right-text.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/clipboard-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/clipboard-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/clipboard-plus-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/clipboard-plus-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/clipboard2-minus",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/clipboard2-minus.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/cloud-plus",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/cloud-plus.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/cloud-snow",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/cloud-snow.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/collection",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/collection.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/columns",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/columns.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/credit-card-2-back-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/credit-card-2-back-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/credit-card-2-front",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/credit-card-2-front.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/database-check",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/database-check.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/emoji-dizzy",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/emoji-dizzy.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/emoji-wink-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/emoji-wink-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/exclamation-lg",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/exclamation-lg.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/exclamation-triangle",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/exclamation-triangle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/eye-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/eye-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/fast-forward-circle",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/fast-forward-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-break",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-break.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-code-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-code-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-code",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-code.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-earmark-arrow-down-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-earmark-arrow-down-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-earmark-code-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-earmark-code-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-earmark-minus-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-earmark-minus-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-earmark-pdf",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-earmark-pdf.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-earmark-ruled",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-earmark-ruled.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-earmark-slides-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-earmark-slides-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-slides",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-slides.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-spreadsheet-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-spreadsheet-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/file-x",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/file-x.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/flag",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/flag.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/floppy2-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/floppy2-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/floppy2",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/floppy2.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/folder-symlink",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/folder-symlink.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/folder2-open",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/folder2-open.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/fuel-pump-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/fuel-pump-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/gift",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/gift.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/globe",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/globe.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/globe2",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/globe2.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/headphones",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/headphones.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/hexagon-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/hexagon-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/keyboard",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/keyboard.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/laptop-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/laptop-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/list-nested",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/list-nested.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/modem-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/modem-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/mouse3-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/mouse3-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/nut",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/nut.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/pc",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/pc.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/people",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/people.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/person-dash-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/person-dash-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/person-dash",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/person-dash.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/person-fill-x",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/person-fill-x.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/person-wheelchair",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/person-wheelchair.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/plugin",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/plugin.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/plus-lg",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/plus-lg.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/plus-square-dotted",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/plus-square-dotted.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/postage",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/postage.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/puzzle",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/puzzle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/reply-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/reply-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/rss-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/rss-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/save",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/save.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/sign-no-parking",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/sign-no-parking.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/sign-turn-left",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/sign-turn-left.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/sign-turn-right-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/sign-turn-right-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/sign-turn-slight-left-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/sign-turn-slight-left-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/skip-backward",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/skip-backward.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/suit-club",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/suit-club.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/sunset-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/sunset-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/telephone-minus-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/telephone-minus-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/telephone-outbound-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/telephone-outbound-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/terminal-x",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/terminal-x.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/ticket-detailed-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/ticket-detailed-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/voicemail",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/voicemail.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/wikipedia",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/wikipedia.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "bootstrap/x-square-fill",
+      "library": "bootstrap_icons",
+      "rel_path": "datasets/raw/bootstrap-icons/icons/x-square-fill.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/academic-cap",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/academic-cap.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/adjustments-horizontal",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/adjustments-horizontal.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/archive-box",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/archive-box.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/arrow-down-on-square",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/arrow-down-on-square.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/arrow-small-down",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/arrow-small-down.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/arrow-trending-up",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/arrow-trending-up.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/arrow-turn-right-down",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/arrow-turn-right-down.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/arrow-turn-up-right",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/arrow-turn-up-right.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/arrow-uturn-up",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/arrow-uturn-up.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/arrows-right-left",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/arrows-right-left.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/arrows-up-down",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/arrows-up-down.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/bars-3-bottom-left",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/bars-3-bottom-left.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/bars-3-bottom-right",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/bars-3-bottom-right.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/bell",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/bell.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/bolt-slash",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/bolt-slash.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/book-open",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/book-open.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/bookmark-square",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/bookmark-square.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/building-storefront",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/building-storefront.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/chat-bubble-bottom-center-text",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/chat-bubble-bottom-center-text.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/clipboard-document-list",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/clipboard-document-list.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/clipboard-document",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/clipboard-document.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/cloud",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/cloud.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/command-line",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/command-line.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/computer-desktop",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/computer-desktop.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/cpu-chip",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/cpu-chip.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/divide",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/divide.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/document-arrow-up",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/document-arrow-up.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/document-currency-euro",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/document-currency-euro.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/document-text",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/document-text.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/exclamation-triangle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/exclamation-triangle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/folder-minus",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/folder-minus.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/gif",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/gif.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/lock-open",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/lock-open.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/minus-small",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/minus-small.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/pause",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/pause.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/phone-arrow-up-right",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/phone-arrow-up-right.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/phone",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/phone.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/plus-small",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/plus-small.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/presentation-chart-bar",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/presentation-chart-bar.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/rectangle-stack",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/rectangle-stack.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/rocket-launch",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/rocket-launch.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/rss",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/rss.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/scissors",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/scissors.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/server",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/server.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/shopping-cart",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/shopping-cart.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/signal",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/signal.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/squares-2x2",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/squares-2x2.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/user-circle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/user-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/users",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/users.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/outline/wrench-screwdriver",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/outline/wrench-screwdriver.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/archive-box-arrow-down",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/archive-box-arrow-down.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-down-right",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-down-right.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-left-start-on-rectangle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-left-start-on-rectangle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-right-start-on-rectangle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-right-start-on-rectangle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-small-left",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-small-left.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-small-right",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-small-right.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-small-up",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-small-up.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-trending-down",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-trending-down.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-turn-down-left",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-turn-down-left.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-up-right",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-up-right.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-up-tray",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-up-tray.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/arrow-up",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/arrow-up.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/backward",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/backward.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/bars-3",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/bars-3.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/camera",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/camera.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/chat-bubble-bottom-center",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/chat-bubble-bottom-center.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/check-badge",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/check-badge.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/check-circle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/check-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/chevron-double-left",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/chevron-double-left.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/chevron-down",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/chevron-down.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/chevron-right",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/chevron-right.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/clipboard-document-check",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/clipboard-document-check.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/clipboard",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/clipboard.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/cloud-arrow-down",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/cloud-arrow-down.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/currency-euro",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/currency-euro.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/document-currency-rupee",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/document-currency-rupee.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/ellipsis-vertical",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/ellipsis-vertical.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/exclamation-circle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/exclamation-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/finger-print",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/finger-print.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/gif",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/gif.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/hashtag",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/hashtag.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/identification",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/identification.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/inbox-stack",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/inbox-stack.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/lifebuoy",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/lifebuoy.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/list-bullet",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/list-bullet.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/magnifying-glass-minus",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/magnifying-glass-minus.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/minus-circle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/minus-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/paint-brush",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/paint-brush.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/pause-circle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/pause-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/phone-arrow-up-right",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/phone-arrow-up-right.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/qr-code",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/qr-code.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/question-mark-circle",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/question-mark-circle.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/rectangle-stack",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/rectangle-stack.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/server",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/server.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/signal",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/signal.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/star",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/star.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/strikethrough",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/strikethrough.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/trash",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/trash.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/user",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/user.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "heroicons/solid/x-mark",
+      "library": "heroicons",
+      "rel_path": "datasets/raw/heroicons/optimized/24/solid/x-mark.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "material/20mp_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/20mp/materialsymbolsoutlined/20mp_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/9k_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/9k/materialsymbolsoutlined/9k_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/account_box_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/account_box/materialsymbolsoutlined/account_box_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/add_row_below_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/add_row_below/materialsymbolsoutlined/add_row_below_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/assistant_navigation_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/assistant_navigation/materialsymbolsoutlined/assistant_navigation_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/bar_chart_off_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/bar_chart_off/materialsymbolsoutlined/bar_chart_off_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/barefoot_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/barefoot/materialsymbolsoutlined/barefoot_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/battery_charging_20_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/battery_charging_20/materialsymbolsoutlined/battery_charging_20_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/battery_charging_30_2_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/battery_charging_30_2/materialsymbolsoutlined/battery_charging_30_2_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/battery_full_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/battery_full/materialsymbolsoutlined/battery_full_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/battery_full_alt_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/battery_full_alt/materialsymbolsoutlined/battery_full_alt_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/bedroom_parent_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/bedroom_parent/materialsymbolsoutlined/bedroom_parent_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/bookmark_flag_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/bookmark_flag/materialsymbolsoutlined/bookmark_flag_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/bookmark_star_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/bookmark_star/materialsymbolsoutlined/bookmark_star_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/books_movies_and_music_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/books_movies_and_music/materialsymbolsoutlined/books_movies_and_music_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/breastfeeding_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/breastfeeding/materialsymbolsoutlined/breastfeeding_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/brightness_4_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/brightness_4/materialsymbolsoutlined/brightness_4_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/browser_updated_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/browser_updated/materialsymbolsoutlined/browser_updated_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/calendar_view_month_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/calendar_view_month/materialsymbolsoutlined/calendar_view_month_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/camera_front_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/camera_front/materialsymbolsoutlined/camera_front_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/check_alert_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/check_alert/materialsymbolsoutlined/check_alert_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/chrome_reader_mode_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/chrome_reader_mode/materialsymbolsoutlined/chrome_reader_mode_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/cleaning_services_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/cleaning_services/materialsymbolsoutlined/cleaning_services_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/cloud_sync_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/cloud_sync/materialsymbolsoutlined/cloud_sync_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/communities_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/communities/materialsymbolsoutlined/communities_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/construction_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/construction/materialsymbolsoutlined/construction_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/counter_8_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/counter_8/materialsymbolsoutlined/counter_8_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/currency_ruble_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/currency_ruble/materialsymbolsoutlined/currency_ruble_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/device_band_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/device_band/materialsymbolsoutlined/device_band_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/diagnosis_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/diagnosis/materialsymbolsoutlined/diagnosis_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/dinner_dining_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/dinner_dining/materialsymbolsoutlined/dinner_dining_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/domain_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/domain/materialsymbolsoutlined/domain_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/emoji_nature_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/emoji_nature/materialsymbolsoutlined/emoji_nature_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/emoticon_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/emoticon/materialsymbolsoutlined/emoticon_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/enterprise_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/enterprise/materialsymbolsoutlined/enterprise_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/equalizer_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/equalizer/materialsymbolsoutlined/equalizer_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/eyeglasses_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/eyeglasses/materialsymbolsoutlined/eyeglasses_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/face_retouching_off_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/face_retouching_off/materialsymbolsoutlined/face_retouching_off_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/flowchart_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/flowchart/materialsymbolsoutlined/flowchart_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/folder_eye_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/folder_eye/materialsymbolsoutlined/folder_eye_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/format_h1_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/format_h1/materialsymbolsoutlined/format_h1_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/format_h4_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/format_h4/materialsymbolsoutlined/format_h4_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/format_indent_decrease_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/format_indent_decrease/materialsymbolsoutlined/format_indent_decrease_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/garage_door_open_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/garage_door_open/materialsymbolsoutlined/garage_door_open_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/gate_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/gate/materialsymbolsoutlined/gate_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/grid_goldenratio_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/grid_goldenratio/materialsymbolsoutlined/grid_goldenratio_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/h_mobiledata_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/h_mobiledata/materialsymbolsoutlined/h_mobiledata_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/hallway_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/hallway/materialsymbolsoutlined/hallway_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/headset_mic_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/headset_mic/materialsymbolsoutlined/headset_mic_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/inbox_text_person_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/inbox_text_person/materialsymbolsoutlined/inbox_text_person_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/ink_highlighter_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/ink_highlighter/materialsymbolsoutlined/ink_highlighter_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/interpreter_mode_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/interpreter_mode/materialsymbolsoutlined/interpreter_mode_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/keyboard_external_input_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/keyboard_external_input/materialsymbolsoutlined/keyboard_external_input_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/king_bed_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/king_bed/materialsymbolsoutlined/king_bed_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/language_chinese_pinyin_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/language_chinese_pinyin/materialsymbolsoutlined/language_chinese_pinyin_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/language_us_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/language_us/materialsymbolsoutlined/language_us_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/local_mall_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/local_mall/materialsymbolsoutlined/local_mall_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/looks_0_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/looks_0/materialsymbolsoutlined/looks_0_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/looks_8_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/looks_8/materialsymbolsoutlined/looks_8_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/looks_two_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/looks_two/materialsymbolsoutlined/looks_two_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/markunread_mailbox_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/markunread_mailbox/materialsymbolsoutlined/markunread_mailbox_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/military_tech_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/military_tech/materialsymbolsoutlined/military_tech_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/mobile_chat_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/mobile_chat/materialsymbolsoutlined/mobile_chat_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/mobile_share_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/mobile_share/materialsymbolsoutlined/mobile_share_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/mobile_sound_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/mobile_sound/materialsymbolsoutlined/mobile_sound_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/moving_beds_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/moving_beds/materialsymbolsoutlined/moving_beds_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/navigate_next_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/navigate_next/materialsymbolsoutlined/navigate_next_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/nearby_error_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/nearby_error/materialsymbolsoutlined/nearby_error_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/nest_farsight_cool_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/nest_farsight_cool/materialsymbolsoutlined/nest_farsight_cool_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/noise_aware_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/noise_aware/materialsymbolsoutlined/noise_aware_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/north_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/north/materialsymbolsoutlined/north_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/notification_multiple_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/notification_multiple/materialsymbolsoutlined/notification_multiple_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/notification_settings_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/notification_settings/materialsymbolsoutlined/notification_settings_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/phonelink_setup_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/phonelink_setup/materialsymbolsoutlined/phonelink_setup_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/pill_off_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/pill_off/materialsymbolsoutlined/pill_off_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/polymer_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/polymer/materialsymbolsoutlined/polymer_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/resize_window_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/resize_window/materialsymbolsoutlined/resize_window_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/schema_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/schema/materialsymbolsoutlined/schema_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/settings_accessibility_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/settings_accessibility/materialsymbolsoutlined/settings_accessibility_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/share_off_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/share_off/materialsymbolsoutlined/share_off_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/shutter_speed_minus_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/shutter_speed_minus/materialsymbolsoutlined/shutter_speed_minus_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/signal_cellular_alt_1_bar_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/signal_cellular_alt_1_bar/materialsymbolsoutlined/signal_cellular_alt_1_bar_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/signal_disconnected_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/signal_disconnected/materialsymbolsoutlined/signal_disconnected_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/skillet_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/skillet/materialsymbolsoutlined/skillet_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/split_scene_up_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/split_scene_up/materialsymbolsoutlined/split_scene_up_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/sports_golf_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/sports_golf/materialsymbolsoutlined/sports_golf_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/sports_score_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/sports_score/materialsymbolsoutlined/sports_score_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/swipe_down_alt_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/swipe_down_alt/materialsymbolsoutlined/swipe_down_alt_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/tab_close_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/tab_close/materialsymbolsoutlined/tab_close_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/team_dashboard_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/team_dashboard/materialsymbolsoutlined/team_dashboard_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/things_to_do_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/things_to_do/materialsymbolsoutlined/things_to_do_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/time_auto_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/time_auto/materialsymbolsoutlined/time_auto_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/timer_3_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/timer_3/materialsymbolsoutlined/timer_3_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/top_panel_open_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/top_panel_open/materialsymbolsoutlined/top_panel_open_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/uppercase_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/uppercase/materialsymbolsoutlined/uppercase_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/video_library_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/video_library/materialsymbolsoutlined/video_library_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/view_week_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/view_week/materialsymbolsoutlined/view_week_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/vitals_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/vitals/materialsymbolsoutlined/vitals_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/window_sensor_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/window_sensor/materialsymbolsoutlined/window_sensor_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "material/yoshoku_24px",
+      "library": "material_symbols",
+      "rel_path": "datasets/raw/material-symbols/symbols/web/yoshoku/materialsymbolsoutlined/yoshoku_24px.svg",
+      "expected_regime": "integer"
+    },
+    {
+      "id": "logo/apachedolphinscheduler",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/apachedolphinscheduler.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/apacheguacamole",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/apacheguacamole.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/caddy",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/caddy.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/debian",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/debian.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/folium",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/folium.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/furrynetwork",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/furrynetwork.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/librewolf",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/librewolf.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/ollama",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/ollama.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/quantcast",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/quantcast.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/rotaryinternational",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/rotaryinternational.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/ticketmaster",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/ticketmaster.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/vegas",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/vegas.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/vrchat",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/vrchat.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/wayland",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/wayland.svg",
+      "expected_regime": "decimal"
+    },
+    {
+      "id": "logo/zingat",
+      "library": "logos_simple_icons",
+      "rel_path": "datasets/raw/simple-icons/icons/zingat.svg",
+      "expected_regime": "decimal"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "total": 30,
+  "sim_converged_delta1": 28,
+  "modes": {
+    "svgo_p3": {
+      "exact_n_match": 27,
+      "exact_n_pct": 90.0,
+      "within_delta1_pct": 93.33,
+      "surviving_anchor_ber": 0.0,
+      "bits_checked": 1078,
+      "max_sim_stronground_err": 0.0
+    },
+    "svgo_aggressive": {
+      "exact_n_match": 25,
+      "exact_n_pct": 83.33,
+      "within_delta1_pct": 86.67,
+      "surviving_anchor_ber": 0.0,
+      "bits_checked": 980,
+      "max_sim_stronground_err": 0.0
+    }
+  }
+}

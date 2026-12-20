@@ -1,0 +1,39 @@
+{
+  "elapsed_sec": 163.5,
+  "delta0_vs_delta1": {
+    "svgo_p3": {
+      "d0_pct": 90.87,
+      "d1_pct": 99.52
+    },
+    "svgo_aggressive": {
+      "d0_pct": 88.46,
+      "d1_pct": 97.12
+    },
+    "scour_p5": {
+      "d0_pct": 91.35,
+      "d1_pct": 99.52
+    },
+    "scour_p4": {
+      "d0_pct": 91.35,
+      "d1_pct": 99.52
+    },
+    "minify_default": {
+      "d0_pct": 91.83,
+      "d1_pct": 100.0
+    },
+    "minify_prec": {
+      "d0_pct": 91.83,
+      "d1_pct": 100.0
+    },
+    "oxvg_default": {
+      "d0_pct": 89.42,
+      "d1_pct": 98.56
+    }
+  },
+  "spatial_ablation": {
+    "eligible_icons": 221,
+    "chaining_rate_pct": 0.0,
+    "spatial_none_recovery_pct": 100.0,
+    "spatial_dom_shuffle_recovery_pct": 100.0
+  }
+}

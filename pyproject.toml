@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "svgwm"
+version = "0.1.0"
+description = "Optimizer-Aware Authenticated Watermarking for SVG Icons"
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography>=42.0",
+    "lxml>=5.0",
+    "svgelements>=1.9.6",
+    "reedsolo==1.7.0",
+    "resvg-py==0.5.0",
+    "scour==0.38.2",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "Pillow>=10.0",
+    "scikit-image>=0.22",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+svgwm = "svgwm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
